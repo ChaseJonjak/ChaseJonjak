@@ -3,18 +3,35 @@ project:
   output-dir: docs
 
 website:
-  title: "ChaseJonjak"
+  title: "Chase Jonjak"
+  favicon: icon.jpg
   navbar:
+    background: primary
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
-
+      #- about.qmd
+      - text: "Experience"
+        menu:
+        - text: "Pine Brook Water"
+          href: PineBrookWater.qmd
+        - text: "City and County of Broomfield"
+          href: CCOB.qmd
+        - text: "Tasman Geosciences"
+          href: Tasman.qmd
+      - text: "Projects"
+        menu:
+          - text: "Undergraduate Thesis on Pacific Salmonids"
+            href: Salmonids.pdf
+          - text: "Learning to Model Data in R"
+            href: RModeling.qmd
+      - text: "Resume"
+        href: Chase_Jonjak_Resume.pdf
 format:
   html:
     theme:
-      - cosmo
-      - brand
+      - solar
+      #- brand
     css: styles.css
     toc: true
 

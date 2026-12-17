@@ -1,11 +1,30 @@
 ---
-title: "ChaseJonjak"
+title: "Chase Jonjak"
+image: Headshot.jpg
+page-layout: full
+about:
+  template: trestles
+  image-shape: round
+  image-width: 15em
+  links:
+    - text: LinkedIn
+      href: https://www.linkedin.com/in/chasejonjak/
+    - text: Email
+      href: mailto:chase.jonjak@colostate.edu
+    - text: GitHub
+      href: https://github.com/ChaseJonjak
 ---
 
-This is a Quarto website.
+[**Environmental Scientist \| Water Systems Specialist \| Data Scientist**]{style="font-size: 1.1rem;"}
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+# **About Me**
 
-```{r}
-1 + 1
-```
+Hello! I am a Professional Science Master’s student studying Ecosystem Science and Sustainability at Colorado State University, with a focus on water resources. Through my graduate coursework, I am currently expanding my scientific knowledge base as well as my data science skill set in R and Python, such that I can not only collect quality data, but also perform meaningful analysis and draw useful conclusions from it.
+
+I have a broad set of work experiences, spanning from compliance sampling in the oil fields of Greeley, to recreational pond monitoring with the City and County of Broomfield, to the holistic operation of Pine Brook Water District in Boulder. These experiences include ecological field assessments, environmental reporting, chemical verification testing, soil sampling, surface and groundwater sampling, remote sensing, drinking water treatment plant operation, and drinking water distribution system maintenance and repair.
+
+Through my experience and my graduate education, I aim to build out my skill set such that I can perform every aspect of environmental science, from project design to implementation, to statistical analysis and the reporting of findings.
+
+Outside of my work, I enjoy rock climbing, hiking, camping, skiing, or just staying in with my cat, Macaroni (pictured below)
+
+![](Macaroni.jpg)

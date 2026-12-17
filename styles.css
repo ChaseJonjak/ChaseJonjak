@@ -1,1 +1,89 @@
-/* css styles */
+@media (min-width: 992px) {
+  div.quarto-about-trestles {
+    display: grid !important;
+    grid-template-columns: 30% 70% !important;
+    justify-content: start !important;
+  }
+
+  div.quarto-about-trestles .about-entity {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    padding-left: 0 !important;
+    padding-right: 1.5rem !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    text-align: center !important;
+  }
+
+  /* Target inner wrapper and individual elements inside the left column */
+  div.quarto-about-trestles .about-entity > *,
+  div.quarto-about-trestles .about-entity .entity-contents,
+  div.quarto-about-trestles .about-entity header,
+  div.quarto-about-trestles .about-entity .quarto-title {
+    width: 100% !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    text-align: center !important;
+  }
+
+  div.quarto-about-trestles .about-entity img,
+  div.quarto-about-trestles .about-entity .about-image {
+    display: block !important;
+    width: 11em !important;
+    height: 11em !important;
+    aspect-ratio: 1 / 1 !important;
+    object-fit: cover !important;
+    object-position: center top !important;
+    border-radius: 50% !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+
+  div.quarto-about-trestles .about-entity .about-links {
+    display: flex !important;
+    justify-content: center !important;
+    width: 100% !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+
+  div.quarto-about-trestles .about-contents {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding-left: 1.5rem !important;
+    border-left: 1px solid rgba(255, 255, 255, 0.15);
+  }
+}
+
+div.quarto-about-trestles .about-entity .subtitle,
+div.quarto-about-trestles .about-entity p.subtitle {
+  font-size: 1rem !important;
+  line-height: 1.4 !important;
+  margin-top: 0.4rem !important;
+  margin-bottom: 1rem !important;
+  opacity: 0.9;
+}
+
+/* Remove bottom margin from all images, figures, and side-by-side image rows */
+img,
+img.img-fluid,
+figure,
+figure.figure,
+.quarto-figure,
+.quarto-layout-row,
+.quarto-layout-panel {
+  margin-bottom: 0 !important;
+}
+
+/* Pull h5 descriptors up to cancel Bootstrap's 1rem bottom margin on <p>-wrapped images */
+h5,
+.h5,
+p + h5,
+p + .h5 {
+  margin-top: -0.65rem !important;
+}

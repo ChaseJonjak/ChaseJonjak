@@ -1,10 +1,24 @@
 [
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "ChaseJonjak",
+    "objectID": "Tasman.html",
+    "href": "Tasman.html",
+    "title": "Tasman Geosciences",
     "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites.\n\n1 + 1\n\n[1] 2"
+    "text": "Environmental Scientist | Broomfield, CO | June 2022 - January 2023 \nGroundwater monitoring well in the middle of a field in the depths of winter\nMy role with Tasman Geosciences was my first coming out of college. As a junior environmental scientist, I worked on a specialized team, contracted to Petroleum Distribution Corporation, or PDC for short (yes, that is the real name of the company we worked for). We fulfilled the environmental legal compliance requirements involved with decommissioning oil and gas drilling pads. Whenever PDC wanted to take a site offline, they would have us come in to oversee the decommissioning activities and take soil samples to confirm there was no contamination left behind by their activities. In the event that there was contamination, we would oversee removal of all contaminated soil that could be found, and when that contamination was in contact with groundwater, we would install groundwater monitoring wells at the site, and sample those wells at regular intervals until the water came back clean, indicating that PDC could legally leave the site for good.\nDuties and Projects\n\nPreparing environmental reporting documents for submission to the state, including creation of analytical tables and figures.\nconfirmation sampling, labeling, packaging, documentation, and transportation to the laboratory for testing of both soil and groundwater.\nSpecialized low-flow / minimal draw down groundwater sampling as needed.\nExcavation oversight\nInstallation, maintenance, and retirement of groundwater monitoring wells.\nDaily job safety analysis in compliance with OSHA standards.\n\n \nRemoval of severely contaminated soil (left), and preparation of soil samples (right)"
+  },
+  {
+    "objectID": "RModeling.html",
+    "href": "RModeling.html",
+    "title": "Learning to Model Data in R",
+    "section": "",
+    "text": "Hydrological Modeling for Coursework in WR416\nThe following figures 1-3 are pulled straight from my coursework this semester in WR416 intro to hydrology. They are in various stages of polish and thus do not represent the most finished work I can create, but nonetheless they serve as an example of the kinds of modeling I have been learning.\nFigure 1. Seasonal comparison of precipitation (P), potential evapotranspiration (PET), and streamflow (Q) for the drainage area of USGS-05014500 Swiftcurrent Creek at Many Glacier MT for water years 2006-2026. (Data sources: GridMET via Climate Engine for P and PET, USGS NWIS for Q).\nFigure 2. Multi-panel graph showing snow depth, rain, volumetric water content, and stream discharge for Mill Creek from October 2016 through September 2018.\nFigure 3. Comparing Net Radiation, VPD, Wind Speed, and ET over 2025 for the Mohave and Fruita during 2026.\n\n\nInvestigative Data Visualization of Water Main Breaks for Pine Brook Water\nFigures 4 and 5 below are some that I quickly put together for work at Pine Brook Water District as we attempted to analyze the relationships between water main breaks and time of year / temperature / temperature change. They are not polished for a formal report, but reflect some investigative data visualization I have performed. Using these figures, we were able to explain to our board of directors that water main breaks are not fully unpredictable in terms of timing, and do have strong correlations with the time of the year, and presumably with temperature. Looking at these two figures together, it is clear that more breaks occur during the colder months, and it seems likely that more occur during periods when the temperature is starting to get colder quickly. Interestingly, and counter to our expectations, these figures do not show a general trend that rapid temperature change correlates with more main breaks, as there are not many breaks as the temperature climbs rapidly in June, but only as the temperature gets colder quickly.\n\nFigure 4. Total water main breaks by month in Pine Brook Water District from 2007 through 2026.\n\nFigure 5. Average filtered water temperature leaving the Pine Brook Water District water treatment plant from 8/6/24 through 12/9/26. Note, data is averaged per month and displayed on a line. Data between the points is an estimation."
+  },
+  {
+    "objectID": "PineBrookWater.html",
+    "href": "PineBrookWater.html",
+    "title": "Pine Brook Water",
+    "section": "",
+    "text": "Water Treatment and Distribution Operator | Boulder, CO | 4/22/24 - 12/31/26  \nPine Brook Water Treatment Plant from the top of the reservoir (left) and me out in the system (right)\nDuring my time at Pine Brook Water, I was one of only 3 full time employees at the small district (419 service connections). This meant that I had my hands in every aspect of the business, which I absolutely loved. I worked closely, and often coordinated logistically with the firefighters of Boulder Mountain Fire Protection District, with whom we shared an office building. I am particularly grateful for my time at Pine Brook, as I feel I learned and grew tremendously as both a person and a professional due to the wide breadth of duties involved in the position.\nDuties and Projects\n\nOperating, maintaining, and diagnosing issues with our two membrane ultrafiltration units.\nPerforming weekly chemical verification testing on our raw, finished, and discharged water.\nMonthly sample collection, documentation, and sample delivery to the laboratory for coliform, disinfection-by-products, TSS, PFAs, radionuclides, and more.\nRegular monitoring, maintenance, and repair of our local and remote pump houses, and the reservoir.\nWater main repair including excavation oversight, heavy machinery operation, etc.\nCustomer payment collection, processing, depositing.\nAnswering the phone for customer questions, complaints, etc.\nRevised and reformatted our entire library of standard operating procedures, built new custom time sheets, and revamped our digital record keeping systems.\nAttending, contributing to, and taking minutes for monthly board meetings.\nCoordinating and verifying water rights priority and in-stream flow levels for allowable raw water transfer to the reservoir.\nOversight and assistance of contractors including storage tank rehabilitation specialists, pump engineers, inspectors, etc.\nWeekend and on-call responsibility.\n\n\nRepair clamp being put on a broken water main."
   },
   {
     "objectID": "about.html",
@@ -12,5 +26,33 @@
     "title": "About",
     "section": "",
     "text": "About this site\n\n1 + 1\n\n[1] 2"
+  },
+  {
+    "objectID": "CCOB.html",
+    "href": "CCOB.html",
+    "title": "City and County of Broomfield",
+    "section": "",
+    "text": "Water Quality Assistant | Broomfield, CO | April 2023 - November 2023 \nView from our sample collection vessel on a recreational pond in Broomfield, CO\nWith the City and County of Broomfield, I was a seasonal intern who’s role was focused on assisting with the recreational pond monitoring program. We regularly visited, sampled, and generally monitored and maintained roughly 10 recreational ponds, as well as the drinking water reservoir and an additional raw water storage reservoir. Though my position was focused on pond monitoring, I also assisted wherever I was needed or could be of use.\nDuties and Projects\n\nEcological assessment of recreational ponds as well as reservoirs, including sample collection, conducting counts of observed birds and other wildlife, collecting data from a sonde probe, secci disk measurements, and more\nPhylogenetic algae characterization and testing for harmful cyanotoxic algae.\nPerforming MMO-MUG testing for e. coli and other coliform bacteria.\nPerforming titrations for Ca, Mg, and combined hardness\nPerforming TDS, and TSS analysis via filtering, drying, and weighing.\nAssistance with compliance lead and copper sampling, including route planning, sample container distribution, and sample collection, preservation, and documentation.\n\n \nObserving underwater plant growth (left), and attempting to get a sample free from algae (right)"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Chase Jonjak",
+    "section": "",
+    "text": "Environmental Scientist | Water Systems Specialist | Data Scientist"
+  },
+  {
+    "objectID": "index.html#about-me",
+    "href": "index.html#about-me",
+    "title": "Chase Jonjak",
+    "section": "About Me",
+    "text": "About Me\nHello! I am a Professional Science Master’s student studying Ecosystem Science and Sustainability at Colorado State University, with a focus on water resources. Through my graduate coursework, I am currently expanding my scientific knowledge base as well as my data science skill set in R and Python, such that I can not only collect quality data, but also perform meaningful analysis and draw useful conclusions from it.\nI have a broad set of work experiences, spanning from compliance sampling in the oil fields of Greeley, to recreational pond monitoring with the City and County of Broomfield, to the holistic operation of Pine Brook Water District in Boulder. These experiences include ecological field assessments, environmental reporting, chemical verification testing, soil sampling, surface and groundwater sampling, remote sensing, drinking water treatment plant operation, and drinking water distribution system maintenance and repair.\nThrough my experience and my graduate education, I aim to build out my skill set such that I can perform every aspect of environmental science, from project design to implementation, to statistical analysis and the reporting of findings.\nOutside of my work, I enjoy rock climbing, hiking, camping, skiing, or just staying in with my cat, Macaroni (pictured below)"
+  },
+  {
+    "objectID": "Resume.html",
+    "href": "Resume.html",
+    "title": "Resume",
+    "section": "",
+    "text": "THIS IS DEFUNCT"
   }
 ]
